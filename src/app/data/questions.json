@@ -1,0 +1,990 @@
+[
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "Which data structure operates on a LIFO (Last In First Out) principle?",
+      "options": ["Queue", "Stack", "Linked List", "Tree"],
+      "correctAnswer": "Stack",
+      "domain": ["software-engineering", "backend", "algorithms", "computer-science"]
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "What is the time complexity of binary search?",
+      "options": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+      "correctAnswer": "O(log n)",
+      "domain": ["software-engineering", "algorithms", "computer-science"]
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "question": "Explain the concept of recursion and provide a simple example.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "backend", "algorithms", "computer-science"]
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a JavaScript data type?",
+      "options": ["String", "Boolean", "Character", "Number"],
+      "correctAnswer": "Character",
+      "domain": ["frontend", "javascript", "software-engineering"]
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "question": "What is the difference between '==' and '===' operators in JavaScript?",
+      "correctAnswer": "",
+      "domain": ["frontend", "javascript", "software-engineering"]
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "Which CSS property is used to control the spacing between elements?",
+      "options": ["margin", "padding", "border", "position"],
+      "correctAnswer": "margin",
+      "domain": ["frontend", "css", "software-engineering"]
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What is the purpose of the useEffect hook in React?",
+      "options": [
+        "To handle form submissions",
+        "To perform side effects in function components",
+        "To create new components",
+        "To style components"
+      ],
+      "correctAnswer": "To perform side effects in function components",
+      "domain": ["frontend", "react", "software-engineering"]
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "Which HTTP status code indicates a successful response?",
+      "options": ["200", "404", "500", "301"],
+      "correctAnswer": "200",
+      "domain": ["backend", "api", "networking", "software-engineering"]
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "question": "Explain the concept of database normalization and its benefits.",
+      "correctAnswer": "",
+      "domain": ["backend", "database", "database-manager", "software-engineering"]
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "Which of the following is a NoSQL database?",
+      "options": ["MySQL", "PostgreSQL", "MongoDB", "Oracle"],
+      "correctAnswer": "MongoDB",
+      "domain": ["backend", "database", "database-manager", "software-engineering"]
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "What is the primary purpose of a firewall in network security?",
+      "options": [
+        "To encrypt data",
+        "To filter network traffic",
+        "To compress data",
+        "To accelerate network speed"
+      ],
+      "correctAnswer": "To filter network traffic",
+      "domain": ["cybersecurity", "networking", "software-engineering"]
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "Which encryption algorithm is considered asymmetric?",
+      "options": ["AES", "DES", "RSA", "Blowfish"],
+      "correctAnswer": "RSA",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "question": "Explain the difference between authentication and authorization in cybersecurity.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a neural network in machine learning?",
+      "options": [
+        "To store data efficiently",
+        "To model complex patterns and relationships in data",
+        "To encrypt sensitive information",
+        "To compress large datasets"
+      ],
+      "correctAnswer": "To model complex patterns and relationships in data",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 15,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common activation function in neural networks?",
+      "options": ["ReLU", "Sigmoid", "Tanh", "Quadratic"],
+      "correctAnswer": "Quadratic",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "question": "Explain the concept of overfitting in machine learning and how to prevent it.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 17,
+      "type": "multiple-choice",
+      "question": "Which SQL command is used to retrieve data from a database?",
+      "options": ["INSERT", "UPDATE", "SELECT", "DELETE"],
+      "correctAnswer": "SELECT",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 18,
+      "type": "multiple-choice",
+      "question": "What is a foreign key in a relational database?",
+      "options": [
+        "A key that must be unique for each record",
+        "A field that links to the primary key of another table",
+        "A key used for encryption",
+        "A backup key used when the primary key fails"
+      ],
+      "correctAnswer": "A field that links to the primary key of another table",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "question": "Explain the concept of database indexing and its benefits for query performance.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 20,
+      "type": "multiple-choice",
+      "question": "Which design pattern is used to create an object in one step instead of multiple steps?",
+      "options": ["Factory", "Singleton", "Observer", "Builder"],
+      "correctAnswer": "Builder",
+      "domain": ["software-engineering", "design-patterns"]
+    },
+    {
+      "id": 21,
+      "type": "multiple-choice",
+      "question": "What is the purpose of the SOLID principles in object-oriented design?",
+      "options": [
+        "To make code run faster",
+        "To make code more maintainable and extensible",
+        "To reduce memory usage",
+        "To encrypt sensitive data"
+      ],
+      "correctAnswer": "To make code more maintainable and extensible",
+      "domain": ["software-engineering", "design-patterns"]
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "question": "Explain the concept of dependency injection and its benefits.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "design-patterns"]
+    },
+    {
+      "id": 23,
+      "type": "multiple-choice",
+      "question": "What is Cross-Site Scripting (XSS)?",
+      "options": [
+        "A technique to optimize website loading speed",
+        "A vulnerability that allows attackers to inject client-side scripts",
+        "A method to share scripts between different websites",
+        "A framework for cross-platform development"
+      ],
+      "correctAnswer": "A vulnerability that allows attackers to inject client-side scripts",
+      "domain": ["cybersecurity", "frontend", "software-engineering"]
+    },
+    {
+      "id": 24,
+      "type": "multiple-choice",
+      "question": "What is SQL injection?",
+      "options": [
+        "A technique to optimize SQL queries",
+        "A vulnerability that allows attackers to inject malicious SQL code",
+        "A method to import SQL data",
+        "A tool for database administration"
+      ],
+      "correctAnswer": "A vulnerability that allows attackers to inject malicious SQL code",
+      "domain": ["cybersecurity", "database-manager", "software-engineering"]
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "question": "Explain the concept of defense in depth in cybersecurity.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 26,
+      "type": "multiple-choice",
+      "question": "Which of the following is a supervised learning algorithm?",
+      "options": ["K-means clustering", "Linear regression", "Principal Component Analysis", "Autoencoders"],
+      "correctAnswer": "Linear regression",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 27,
+      "type": "multiple-choice",
+      "question": "What is the purpose of gradient descent in machine learning?",
+      "options": [
+        "To encrypt data",
+        "To optimize model parameters",
+        "To visualize data",
+        "To compress data"
+      ],
+      "correctAnswer": "To optimize model parameters",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "question": "Explain the difference between supervised and unsupervised learning with examples.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 29,
+      "type": "multiple-choice",
+      "question": "What is ACID in the context of database transactions?",
+      "options": [
+        "A database encryption standard",
+        "A set of properties (Atomicity, Consistency, Isolation, Durability)",
+        "A query optimization technique",
+        "A backup strategy"
+      ],
+      "correctAnswer": "A set of properties (Atomicity, Consistency, Isolation, Durability)",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 30,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database index type?",
+      "options": ["B-tree", "Hash", "Bitmap", "Quantum"],
+      "correctAnswer": "Quantum",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "question": "Explain the concept of database sharding and when it should be used.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 32,
+      "type": "multiple-choice",
+      "question": "What is the purpose of version control systems like Git?",
+      "options": [
+        "To compress code files",
+        "To track changes to code and collaborate with others",
+        "To automatically fix bugs in code",
+        "To encrypt sensitive code"
+      ],
+      "correctAnswer": "To track changes to code and collaborate with others",
+      "domain": ["software-engineering", "development-tools"]
+    },
+    {
+      "id": 33,
+      "type": "multiple-choice",
+      "question": "What is continuous integration (CI)?",
+      "options": [
+        "A practice of merging all developer code frequently",
+        "A technique to integrate multiple databases",
+        "A method to continuously monitor server performance",
+        "A way to integrate multiple programming languages"
+      ],
+      "correctAnswer": "A practice of merging all developer code frequently",
+      "domain": ["software-engineering", "devops"]
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "question": "Explain the concept of microservices architecture and its benefits.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "system-design"]
+    },
+    {
+      "id": 35,
+      "type": "multiple-choice",
+      "question": "What is a man-in-the-middle attack?",
+      "options": [
+        "An attack where someone physically stands between two computers",
+        "An attack where the attacker secretly relays and possibly alters communication between two parties",
+        "An attack targeting middle management in organizations",
+        "An attack on middleware components"
+      ],
+      "correctAnswer": "An attack where the attacker secretly relays and possibly alters communication between two parties",
+      "domain": ["cybersecurity", "networking", "software-engineering"]
+    },
+    {
+      "id": 36,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a VPN in cybersecurity?",
+      "options": [
+        "To accelerate internet speed",
+        "To provide a secure, encrypted connection over a less secure network",
+        "To block all incoming network traffic",
+        "To compress data for faster transmission"
+      ],
+      "correctAnswer": "To provide a secure, encrypted connection over a less secure network",
+      "domain": ["cybersecurity", "networking", "software-engineering"]
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "question": "Explain the concept of zero-trust security architecture.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 38,
+      "type": "multiple-choice",
+      "question": "What is transfer learning in the context of deep learning?",
+      "options": [
+        "Transferring data between servers",
+        "Using a pre-trained model as a starting point for a new task",
+        "Transferring learning materials between students",
+        "Moving AI models between different programming languages"
+      ],
+      "correctAnswer": "Using a pre-trained model as a starting point for a new task",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 39,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common type of neural network?",
+      "options": ["Convolutional Neural Network (CNN)", "Recurrent Neural Network (RNN)", "Quantum Neural Network (QNN)", "Feedforward Neural Network"],
+      "correctAnswer": "Quantum Neural Network (QNN)",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "question": "Explain the concept of reinforcement learning and provide an example application.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 41,
+      "type": "multiple-choice",
+      "question": "What is database denormalization?",
+      "options": [
+        "The process of removing redundant data",
+        "The process of adding redundant data to improve read performance",
+        "The process of encrypting database fields",
+        "The process of compressing database tables"
+      ],
+      "correctAnswer": "The process of adding redundant data to improve read performance",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 42,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database replication strategy?",
+      "options": ["Master-Slave", "Multi-Master", "Quantum Replication", "Cascading Replication"],
+      "correctAnswer": "Quantum Replication",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "question": "Explain the CAP theorem and its implications for distributed databases.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 44,
+      "type": "multiple-choice",
+      "question": "What is the primary purpose of Docker in software development?",
+      "options": [
+        "To encrypt code",
+        "To package applications and dependencies into containers",
+        "To automatically fix bugs",
+        "To compress code files"
+      ],
+      "correctAnswer": "To package applications and dependencies into containers",
+      "domain": ["software-engineering", "devops"]
+    },
+    {
+      "id": 45,
+      "type": "multiple-choice",
+      "question": "What is the purpose of Kubernetes?",
+      "options": [
+        "To write automated tests",
+        "To orchestrate and manage containerized applications",
+        "To compile code faster",
+        "To encrypt network traffic"
+      ],
+      "correctAnswer": "To orchestrate and manage containerized applications",
+      "domain": ["software-engineering", "devops"]
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "question": "Explain the concept of Infrastructure as Code (IaC) and its benefits.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "devops"]
+    },
+    {
+      "id": 47,
+      "type": "multiple-choice",
+      "question": "What is a buffer overflow attack?",
+      "options": [
+        "An attack that fills a database with unnecessary data",
+        "An attack that exploits memory allocation to execute malicious code",
+        "An attack that overflows network buffers with traffic",
+        "An attack that fills disk space with junk data"
+      ],
+      "correctAnswer": "An attack that exploits memory allocation to execute malicious code",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 48,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a Security Information and Event Management (SIEM) system?",
+      "options": [
+        "To encrypt network traffic",
+        "To collect and analyze security event data in real-time",
+        "To automatically patch security vulnerabilities",
+        "To physically secure server rooms"
+      ],
+      "correctAnswer": "To collect and analyze security event data in real-time",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "question": "Explain the concept of penetration testing and its role in cybersecurity.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 50,
+      "type": "multiple-choice",
+      "question": "What is the purpose of feature engineering in machine learning?",
+      "options": [
+        "To create new UI features",
+        "To select and transform variables to improve model performance",
+        "To engineer new hardware for AI",
+        "To document feature requests"
+      ],
+      "correctAnswer": "To select and transform variables to improve model performance",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 51,
+      "type": "multiple-choice",
+      "question": "Which of the following is a common technique for handling imbalanced datasets?",
+      "options": ["Gradient descent", "Backpropagation", "SMOTE (Synthetic Minority Over-sampling Technique)", "Dropout"],
+      "correctAnswer": "SMOTE (Synthetic Minority Over-sampling Technique)",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "question": "Explain the concept of explainable AI (XAI) and why it's important.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 53,
+      "type": "multiple-choice",
+      "question": "What is a database transaction?",
+      "options": [
+        "A financial payment for database usage",
+        "A unit of work performed within a database management system",
+        "The process of transferring a database to a new server",
+        "A method to translate database queries between languages"
+      ],
+      "correctAnswer": "A unit of work performed within a database management system",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 54,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database constraint?",
+      "options": ["Primary Key", "Foreign Key", "Unique", "Quantum"],
+      "correctAnswer": "Quantum",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "question": "Explain the concept of database partitioning and its benefits.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 56,
+      "type": "multiple-choice",
+      "question": "What is the purpose of unit testing in software development?",
+      "options": [
+        "To test the entire application as a whole",
+        "To test individual components or functions in isolation",
+        "To test the user interface",
+        "To test the deployment process"
+      ],
+      "correctAnswer": "To test individual components or functions in isolation",
+      "domain": ["software-engineering", "testing"]
+    },
+    {
+      "id": 57,
+      "type": "multiple-choice",
+      "question": "What is the purpose of integration testing?",
+      "options": [
+        "To test individual components in isolation",
+        "To test how components work together",
+        "To test the user interface",
+        "To test the deployment process"
+      ],
+      "correctAnswer": "To test how components work together",
+      "domain": ["software-engineering", "testing"]
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "question": "Explain the concept of Test-Driven Development (TDD) and its benefits.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "testing"]
+    },
+    {
+      "id": 59,
+      "type": "multiple-choice",
+      "question": "What is a denial-of-service (DoS) attack?",
+      "options": [
+        "An attack that steals user credentials",
+        "An attack that attempts to make a service unavailable by overwhelming it",
+        "An attack that encrypts user data for ransom",
+        "An attack that intercepts network traffic"
+      ],
+      "correctAnswer": "An attack that attempts to make a service unavailable by overwhelming it",
+      "domain": ["cybersecurity", "networking", "software-engineering"]
+    },
+    {
+      "id": 60,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a Web Application Firewall (WAF)?",
+      "options": [
+        "To accelerate website loading",
+        "To filter, monitor, and block HTTP traffic to and from a web application",
+        "To compress web content",
+        "To translate websites into different languages"
+      ],
+      "correctAnswer": "To filter, monitor, and block HTTP traffic to and from a web application",
+      "domain": ["cybersecurity", "web-development", "software-engineering"]
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "question": "Explain the concept of threat modeling in cybersecurity.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 62,
+      "type": "multiple-choice",
+      "question": "What is the purpose of regularization in machine learning?",
+      "options": [
+        "To make the model more complex",
+        "To prevent overfitting",
+        "To speed up training",
+        "To visualize data"
+      ],
+      "correctAnswer": "To prevent overfitting",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 63,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common evaluation metric for classification models?",
+      "options": ["Precision", "Recall", "F1 Score", "Mean Squared Error"],
+      "correctAnswer": "Mean Squared Error",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "question": "Explain the concept of bias-variance tradeoff in machine learning.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 65,
+      "type": "multiple-choice",
+      "question": "What is a database view?",
+      "options": [
+        "A physical table in the database",
+        "A virtual table based on the result of a SQL statement",
+        "A graphical interface for database administration",
+        "A backup of a database table"
+      ],
+      "correctAnswer": "A virtual table based on the result of a SQL statement",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 66,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database isolation level?",
+      "options": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Quantum Isolation"],
+      "correctAnswer": "Quantum Isolation",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "question": "Explain the concept of database deadlock and how to prevent it.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 68,
+      "type": "multiple-choice",
+      "question": "What is the purpose of code reviews in software development?",
+      "options": [
+        "To assign blame for bugs",
+        "To improve code quality and share knowledge",
+        "To document code",
+        "To encrypt sensitive code"
+      ],
+      "correctAnswer": "To improve code quality and share knowledge",
+      "domain": ["software-engineering", "development-practices"]
+    },
+    {
+      "id": 69,
+      "type": "multiple-choice",
+      "question": "What is technical debt?",
+      "options": [
+        "The cost of hardware for a project",
+        "The financial investment in technical training",
+        "The implied cost of additional work caused by choosing an easy solution now instead of a better approach",
+        "The debt owed to technical staff"
+      ],
+      "correctAnswer": "The implied cost of additional work caused by choosing an easy solution now instead of a better approach",
+      "domain": ["software-engineering", "development-practices"]
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "question": "Explain the concept of Agile software development and its key principles.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "development-practices"]
+    },
+    {
+      "id": 71,
+      "type": "multiple-choice",
+      "question": "What is phishing in cybersecurity?",
+      "options": [
+        "A technique to optimize website loading speed",
+        "A fraudulent attempt to obtain sensitive information by disguising as a trustworthy entity",
+        "A method to detect network intrusions",
+        "A tool for penetration testing"
+      ],
+      "correctAnswer": "A fraudulent attempt to obtain sensitive information by disguising as a trustworthy entity",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 72,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a Security Operations Center (SOC)?",
+      "options": [
+        "To develop security software",
+        "To monitor and analyze an organization's security posture on an ongoing basis",
+        "To physically secure server rooms",
+        "To train security personnel"
+      ],
+      "correctAnswer": "To monitor and analyze an organization's security posture on an ongoing basis",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "question": "Explain the concept of security by design and its importance in software development.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 74,
+      "type": "multiple-choice",
+      "question": "What is the purpose of cross-validation in machine learning?",
+      "options": [
+        "To validate user credentials across systems",
+        "To assess how well a model generalizes to independent data",
+        "To cross-check code for bugs",
+        "To validate database schemas"
+      ],
+      "correctAnswer": "To assess how well a model generalizes to independent data",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 75,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common type of ensemble learning method?",
+      "options": ["Bagging", "Boosting", "Stacking", "Quantum Ensembling"],
+      "correctAnswer": "Quantum Ensembling",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "question": "Explain the concept of natural language processing (NLP) and its applications.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 77,
+      "type": "multiple-choice",
+      "question": "What is a stored procedure in a database?",
+      "options": [
+        "A way to store data more efficiently",
+        "A saved SQL code that can be reused",
+        "A method to back up database procedures",
+        "A technique to store database credentials"
+      ],
+      "correctAnswer": "A saved SQL code that can be reused",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 78,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database backup strategy?",
+      "options": ["Full backup", "Incremental backup", "Differential backup", "Quantum backup"],
+      "correctAnswer": "Quantum backup",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "question": "Explain the concept of database connection pooling and its benefits.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 80,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a RESTful API?",
+      "options": [
+        "To provide a user interface for applications",
+        "To enable communication between different software systems",
+        "To store data in a database",
+        "To encrypt data transmission"
+      ],
+      "correctAnswer": "To enable communication between different software systems",
+      "domain": ["software-engineering", "api-development", "backend"]
+    },
+    {
+      "id": 81,
+      "type": "multiple-choice",
+      "question": "What is the purpose of the SCRUM methodology?",
+      "options": [
+        "To document code",
+        "To manage software development through iterative, incremental work cadences",
+        "To encrypt sensitive code",
+        "To automate testing"
+      ],
+      "correctAnswer": "To manage software development through iterative, incremental work cadences",
+      "domain": ["software-engineering", "development-practices"]
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "question": "Explain the concept of continuous deployment (CD) and its benefits.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "devops"]
+    },
+    {
+      "id": 83,
+      "type": "multiple-choice",
+      "question": "What is a zero-day vulnerability?",
+      "options": [
+        "A vulnerability that has existed for zero days",
+        "A vulnerability that is unknown to the software vendor and has no patch available",
+        "A vulnerability that takes zero days to exploit",
+        "A vulnerability that affects zero users"
+      ],
+      "correctAnswer": "A vulnerability that is unknown to the software vendor and has no patch available",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 84,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a Security Assertion Markup Language (SAML)?",
+      "options": [
+        "To encrypt data",
+        "To exchange authentication and authorization data between parties",
+        "To mark up security vulnerabilities in code",
+        "To compress security logs"
+      ],
+      "correctAnswer": "To exchange authentication and authorization data between parties",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "question": "Explain the concept of blockchain technology and its potential applications in cybersecurity.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "software-engineering"]
+    },
+    {
+      "id": 86,
+      "type": "multiple-choice",
+      "question": "What is the purpose of dimensionality reduction in machine learning?",
+      "options": [
+        "To increase the number of features",
+        "To reduce the number of features while retaining important information",
+        "To increase model complexity",
+        "To reduce training time without affecting model performance"
+      ],
+      "correctAnswer": "To reduce the number of features while retaining important information",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 87,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common technique for handling missing data?",
+      "options": ["Mean imputation", "Median imputation", "Mode imputation", "Quantum imputation"],
+      "correctAnswer": "Quantum imputation",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "question": "Explain the concept of deep reinforcement learning and its applications.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 89,
+      "type": "multiple-choice",
+      "question": "What is a database trigger?",
+      "options": [
+        "A button in the database interface",
+        "A procedure that automatically executes in response to certain events",
+        "A tool to start the database",
+        "A mechanism to trigger database backups"
+      ],
+      "correctAnswer": "A procedure that automatically executes in response to certain events",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 90,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common database performance optimization technique?",
+      "options": ["Indexing", "Query optimization", "Caching", "Quantum optimization"],
+      "correctAnswer": "Quantum optimization",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "question": "Explain the concept of database replication and its benefits.",
+      "correctAnswer": "",
+      "domain": ["database-manager", "backend", "software-engineering"]
+    },
+    {
+      "id": 92,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a load balancer in system architecture?",
+      "options": [
+        "To balance the electrical load on servers",
+        "To distribute network traffic across multiple servers",
+        "To balance the database load",
+        "To balance the development workload among team members"
+      ],
+      "correctAnswer": "To distribute network traffic across multiple servers",
+      "domain": ["software-engineering", "system-design", "devops"]
+    },
+    {
+      "id": 93,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a message queue in system architecture?",
+      "options": [
+        "To store user messages",
+        "To enable asynchronous communication between services",
+        "To queue system error messages",
+        "To prioritize user requests"
+      ],
+      "correctAnswer": "To enable asynchronous communication between services",
+      "domain": ["software-engineering", "system-design", "backend"]
+    },
+    {
+      "id": 94,
+      "type": "text",
+      "question": "Explain the concept of eventual consistency in distributed systems.",
+      "correctAnswer": "",
+      "domain": ["software-engineering", "system-design", "backend"]
+    },
+    {
+      "id": 95,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a Content Security Policy (CSP)?",
+      "options": [
+        "To optimize content delivery",
+        "To prevent cross-site scripting (XSS) and data injection attacks",
+        "To compress web content",
+        "To manage content updates"
+      ],
+      "correctAnswer": "To prevent cross-site scripting (XSS) and data injection attacks",
+      "domain": ["cybersecurity", "web-development", "software-engineering"]
+    },
+    {
+      "id": 96,
+      "type": "multiple-choice",
+      "question": "What is the purpose of OAuth in web security?",
+      "options": [
+        "To encrypt data",
+        "To provide secure authorization flows for applications",
+        "To authenticate users",
+        "To optimize authentication"
+      ],
+      "correctAnswer": "To provide secure authorization flows for applications",
+      "domain": ["cybersecurity", "web-development", "software-engineering"]
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "question": "Explain the concept of CORS (Cross-Origin Resource Sharing) and its importance in web security.",
+      "correctAnswer": "",
+      "domain": ["cybersecurity", "web-development", "software-engineering"]
+    },
+    {
+      "id": 98,
+      "type": "multiple-choice",
+      "question": "What is the purpose of a confusion matrix in machine learning?",
+      "options": [
+        "To confuse the model during training",
+        "To evaluate the performance of a classification model",
+        "To visualize complex data",
+        "To encrypt model parameters"
+      ],
+      "correctAnswer": "To evaluate the performance of a classification model",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 99,
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT a common type of attention mechanism in deep learning?",
+      "options": ["Self-attention", "Multi-head attention", "Cross-attention", "Quantum attention"],
+      "correctAnswer": "Quantum attention",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "question": "Explain the concept of generative adversarial networks (GANs) and their applications.",
+      "correctAnswer": "",
+      "domain": ["ai-engineer", "machine-learning", "software-engineering"]
+    }
+  ]
+  

@@ -1,26 +1,679 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 220 33% 99%;
+  --foreground: 224 71% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 71% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 71% 4%;
+  --primary: 227 98% 61%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 162 61% 42%;
+  --secondary-foreground: 210 40% 98%;
+  --accent: 258 92% 68%;
+  --accent-foreground: 210 40% 98%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 8% 46%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 227 98% 61%;
+  --radius: 0.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  /* Core background and text colors */
+  --background: 0 0% 7%; /* #121212 */
+  --foreground: 0 0% 88%; /* #E0E0E0 */
+
+  /* Card and popover styling */
+  --card: 0 0% 12%; /* #1E1E1E */
+  --card-foreground: 0 0% 88%; /* #E0E0E0 */
+  --popover: 0 0% 12%; /* #1E1E1E */
+  --popover-foreground: 0 0% 88%; /* #E0E0E0 */
+
+  /* Primary accent - Neon blue */
+  --primary: 202 100% 50%; /* #00A3FF */
+  --primary-foreground: 0 0% 100%; /* #FFFFFF */
+
+  /* Secondary accent - Cyber green */
+  --secondary: 160 83% 39%; /* #10B981 */
+  --secondary-foreground: 0 0% 100%; /* #FFFFFF */
+
+  /* Tertiary accent - Electric purple */
+  --accent: 258 90% 66%; /* #8B5CF6 */
+  --accent-foreground: 0 0% 100%; /* #FFFFFF */
+
+  /* Muted elements */
+  --muted: 0 0% 15%; /* #262626 */
+  --muted-foreground: 0 0% 69%; /* #B0B0B0 */
+
+  /* Destructive elements */
+  --destructive: 0 84% 60%; /* #F87171 */
+  --destructive-foreground: 0 0% 98%; /* #FAFAFA */
+
+  /* Borders and inputs */
+  --border: 0 0% 100% / 0.07; /* #FFFFFF12 */
+  --input: 0 0% 15%; /* #262626 */
+  --ring: 202 100% 50%; /* #00A3FF */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base styles */
+* {
+  border-color: hsl(var(--border));
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+  font-family: "Inter", "Manrope", "SF Pro", system-ui, sans-serif;
 }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* Custom utility classes */
+.gradient-primary {
+  background-image: linear-gradient(to right, #2742e5, #3a5efd);
+}
+
+.gradient-primary-accent {
+  background-image: linear-gradient(to right, #2742e5, #3a5efd, #7944f7);
+}
+
+.gradient-secondary {
+  background-image: linear-gradient(to right, #1e8c6f, #2aad88);
+}
+
+.gradient-accent {
+  background-image: linear-gradient(to right, #7944f7, #8a63f9);
+}
+
+.text-gradient-primary {
+  background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #2742e5, #5c85ff);
+}
+
+.text-gradient-primary-accent {
+  background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #2742e5, #3a5efd, #8a63f9);
+}
+
+.card-primary {
+  border: 1px solid #d9e5ff;
+  background-color: white;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card-primary:hover {
+  box-shadow: 0 4px 6px rgba(58, 94, 253, 0.1);
+}
+
+/* Dark mode card styling */
+.dark .card-primary,
+.dark .card-secondary,
+.dark .card-accent {
+  background-color: rgba(30, 30, 30, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.dark .card-primary:hover,
+.dark .card-secondary:hover,
+.dark .card-accent:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn-hover-effect {
+  transition: all 0.3s ease;
+}
+
+.btn-hover-effect:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.glass-effect {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e4e5e9;
+}
+
+.dark .glass-effect {
+  background-color: rgba(30, 30, 30, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Animated underline */
+.animated-underline {
+  position: relative;
+}
+
+.animated-underline::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  width: 0;
+  background-color: #3a5efd;
+  transition: all 0.3s ease;
+}
+
+.animated-underline:hover::after {
+  width: 100%;
+}
+
+.dark .animated-underline::after {
+  background-color: #00a3ff;
+}
+
+/* Fix text colors in dark mode */
+.dark .text-neutral-600 {
+  color: #b0b0b0;
+}
+
+.dark .text-neutral-300 {
+  color: #e0e0e0;
+}
+
+/* Improve dark mode background gradients */
+.dark .bg-gradient-to-b.from-neutral-950.via-neutral-900.to-neutral-900 {
+  background: linear-gradient(to bottom, #121212, #1a1a1a, #1e1e1e);
+}
+
+.dark .bg-gradient-to-br.from-neutral-950.to-neutral-900 {
+  background: linear-gradient(to bottom right, #121212, #1e1e1e);
+}
+
+.dark .bg-gradient-to-br.from-primary-950.to-accent-900 {
+  background: linear-gradient(to bottom right, #001a2c, #2d1a54);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Neon glow effects for dark mode */
+.dark .text-gradient-primary-accent {
+  background-image: linear-gradient(to right, #00a3ff, #8b5cf6);
+  text-shadow: 0 0 15px rgba(0, 163, 255, 0.5);
+}
+
+/* Enhance text visibility in dark mode */
+.dark .enhanced-text-visibility {
+  text-shadow: 0 0 20px rgba(0, 163, 255, 0.5), 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.dark .text-gradient-primary-accent {
+  background-image: linear-gradient(to right, #00a3ff, #8b5cf6, #10b981);
+  text-shadow: 0 0 15px rgba(0, 163, 255, 0.5), 0 0 5px rgba(0, 0, 0, 0.8);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Improve contrast for gradient text in dark mode */
+.dark .gradient-text-enhanced {
+  position: relative;
+  z-index: 1;
+}
+
+.dark .gradient-text-enhanced::before {
+  content: attr(data-text);
+  position: absolute;
+  z-index: -1;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+  left: 0;
+  top: 0;
+}
+
+.dark .glow-effect {
+  box-shadow: 0 0 15px rgba(0, 163, 255, 0.3);
+}
+
+.dark .primary-glow {
+  box-shadow: 0 0 15px rgba(0, 163, 255, 0.4);
+}
+
+.dark .secondary-glow {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+
+.dark .accent-glow {
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+}
+
+/* Dark mode button enhancements */
+.dark .btn-dark-enhanced {
+  background: rgba(0, 163, 255, 0.1);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(0, 163, 255, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2), 0 0 15px rgba(0, 163, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.dark .btn-dark-enhanced:hover {
+  background: rgba(0, 163, 255, 0.2);
+  border: 1px solid rgba(0, 163, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3), 0 0 20px rgba(0, 163, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Dark mode section enhancements */
+.dark .section-dark-enhanced {
+  background: radial-gradient(circle at center, #1e1e1e, #121212);
+  box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.4);
+}
+
+/* Animated gradient border for dark mode */
+.dark .gradient-border {
+  position: relative;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.dark .gradient-border::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #00a3ff, #8b5cf6, #10b981, #00a3ff);
+  background-size: 400% 400%;
+  z-index: -1;
+  border-radius: 0.6rem;
+  animation: gradient-animation 6s ease infinite;
+  opacity: 0.7;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Dark mode specific animations */
+.dark .pulse {
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 163, 255, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(0, 163, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 163, 255, 0);
+  }
+}
+
+/* Glassmorphism components */
+.dark .glassmorphism {
+  background: rgba(30, 30, 30, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Micro-interactions */
+.dark .micro-float {
+  transition: transform 0.3s ease;
+}
+
+.dark .micro-float:hover {
+  transform: translateY(-3px);
+}
+
+.dark .micro-scale {
+  transition: transform 0.3s ease;
+}
+
+.dark .micro-scale:hover {
+  transform: scale(1.02);
+}
+
+/* Button glow effects */
+.dark .btn-glow-primary {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.dark .btn-glow-primary:hover {
+  box-shadow: 0 0 15px rgba(0, 163, 255, 0.5);
+}
+
+.dark .btn-glow-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 163, 255, 0.2);
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dark .btn-glow-primary:hover::after {
+  opacity: 1;
+}
+
+.dark .btn-glow-secondary {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.dark .btn-glow-secondary:hover {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.5);
+}
+
+.dark .btn-glow-accent {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.dark .btn-glow-accent:hover {
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.5);
+}
+
+/* Ultra-thin dividers */
+.dark .divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.07);
+  margin: 1rem 0;
+}
+
+/* Focus states */
+.dark *:focus-visible {
+  outline: 2px solid rgba(0, 163, 255, 0.5);
+  outline-offset: 2px;
+}
+
+/* Add these styles at the end of the file to improve text contrast in the "How It Works" cards */
+
+/* Make the "How It Works" heading more readable in dark mode */
+.dark .text-gradient-primary-accent {
+  background-image: linear-gradient(to right, #00a3ff, #8b5cf6, #10b981);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+/* Improve text contrast in How It Works section */
+.how-it-works-card {
+  color: #333333;
+}
+
+.how-it-works-card h3 {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.how-it-works-card p {
+  color: #4b5563;
+}
+
+.dark .how-it-works-card {
+  color: #e0e0e0;
+}
+
+.dark .how-it-works-card h3 {
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.dark .how-it-works-card p {
+  color: #a0a0a0;
+  font-weight: 500;
+}
+
+/* Add these styles to improve the hero section in dark mode */
+.dark .hero-heading {
+  color: white;
+  text-shadow: none;
+  background: none;
+  -webkit-text-fill-color: white;
+}
+
+.dark .hero-subtitle {
+  color: #e0e0e0;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.dark .theme-toggle-button {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.dark .theme-toggle-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Add these styles at the end of the file */
+
+/* AI Interviewer Avatar styles */
+.ai-avatar-container {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.ai-avatar-glow {
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.ai-avatar-speaking .ai-avatar-glow {
+  opacity: 0.7;
+  animation: pulse 2s infinite;
+}
+
+.dark .ai-avatar-container {
+  background: rgba(0, 163, 255, 0.15);
+}
+
+.dark .ai-avatar-glow {
+  background: radial-gradient(circle, rgba(0, 163, 255, 0.4) 0%, rgba(139, 92, 246, 0.1) 70%, transparent 100%);
+  box-shadow: 0 0 15px rgba(0, 163, 255, 0.3);
+}
+
+/* Enhance message bubbles in the interview */
+.message-bubble {
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.message-bubble:hover {
+  transform: translateY(-1px);
+}
+
+.dark .message-bubble.ai-message {
+  background: rgba(30, 30, 30, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.dark .message-bubble.user-message {
+  background: rgba(0, 163, 255, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 163, 255, 0.2);
+}
+
+/* Chat interface specific styles */
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.chat-input-container {
+  border-top: 1px solid hsl(var(--border));
+  padding: 1rem;
+  background-color: hsl(var(--background));
+}
+
+/* Virtual interview specific styles */
+.virtual-interview-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.interview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+}
+
+.interview-messages {
+  height: calc(100vh - 350px);
+  min-height: 300px;
+  overflow-y: auto;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+}
+
+.interview-message {
+  margin-bottom: 1.5rem;
+  max-width: 80%;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.interview-message-ai {
+  background-color: hsl(var(--muted));
+  align-self: flex-start;
+}
+
+.interview-message-user {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.interview-input {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .interview-messages {
+    height: calc(100vh - 300px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .interview-messages {
+    height: calc(100vh - 250px);
+  }
+}
+
+/* Add proper spacing for the main content area */
+main.with-footer-spacing {
+  padding-bottom: 2rem;
+}
+
+/* Ensure the chat container doesn't overlap with footer */
+.chat-container {
+  margin-bottom: 2rem;
+  max-height: calc(100vh - 16rem);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive adjustments for the chat area */
+@media (min-width: 768px) {
+  .chat-messages-container {
+    height: 400px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .chat-messages-container {
+    height: 500px;
+  }
+}
+
