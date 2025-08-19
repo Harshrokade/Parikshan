@@ -1,3 +1,43 @@
+# Parikshan.io — AI-Driven Mock Interview Platform
+
+Parikshan.io is a cutting-edge **Next.js-based web application** designed to elevate technical interview preparation through artificial intelligence and immersive simulations.  
+It helps candidates practice mock interviews, get skill-based evaluations, and receive structured feedback — just like in real interviews.
+
+---
+
+## 🚀 Features
+
+- **Resume Parsing & Skill Extraction**  
+  Upload your resume, and the system automatically extracts skills, experience, and keywords using NLP.
+
+- **AI-Powered Mock Interviews**  
+  Dynamic, context-aware interview questions are generated in real-time using AI.
+
+- **Speech-to-Text Integration**  
+  Interact with the system using voice — answers are captured and processed for analysis.
+
+- **Personalized Feedback**  
+  Get detailed feedback highlighting strengths, weaknesses, and improvement areas.
+
+- **Modern & Responsive UI**  
+  Built with **Next.js + TailwindCSS + Framer Motion** for speed, SEO, and smooth animations.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Next.js, React, Tailwind CSS  
+- **Animations:** Framer Motion, CSS Transitions  
+- **AI/ML:** NLP-based Resume Parsing, Dynamic Question Generation  
+- **Backend:** Next.js API Routes  
+- **Database (Optional):** MongoDB / Firebase  
+- **Deployment:** Vercel / GitHub Pages  
+
+---
+
+## 📂 Project Structure
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
